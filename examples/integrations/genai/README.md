@@ -6,7 +6,7 @@ Plug a raw `google.genai.Client` into Guava callbacks. Use this pattern when you
 
 - ✅ You want to use your own `GOOGLE_API_KEY` (or Vertex AI auth) and pay Google directly for the LLM calls.
 - ✅ You need a specific model (e.g. `gemini-2.5-pro`), system instruction, or custom JSON schema.
-- ❌ You just need intent classification or natural-language slot filtering — use [`guava.helpers.llm.IntentRecognizer`](../../../docs/sdk-reference.md) and friends instead. Those work with only a `GUAVA_API_KEY`.
+- ❌ You just need intent classification or natural-language slot filtering — use [`guava.helpers.llm.IntentRecognizer`](https://docs.goguava.ai/sdk-reference/intent-helpers) and friends instead. Those work with only a `GUAVA_API_KEY`.
 
 ## What this example shows
 

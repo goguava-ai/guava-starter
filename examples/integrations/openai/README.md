@@ -6,7 +6,7 @@ Plug a raw `openai.OpenAI` client into Guava callbacks. Use this pattern when yo
 
 - ✅ You want to use your own `OPENAI_API_KEY` and pay OpenAI directly for the LLM calls.
 - ✅ You need a specific model, system prompt, fine-tune, tool-calling pattern, or custom JSON schema.
-- ❌ You just need intent classification or natural-language slot filtering — use the tools provided in [`guava.helpers.llm`](../../../docs/sdk-reference.md) instead. Those work with only a `GUAVA_API_KEY`.
+- ❌ You just need intent classification or natural-language slot filtering — use the tools provided in [`guava.helpers.llm`](https://docs.goguava.ai/sdk-reference/intent-helpers) instead. Those work with only a `GUAVA_API_KEY`.
 
 ## What this example shows
 

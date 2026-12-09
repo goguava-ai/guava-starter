@@ -28,7 +28,7 @@ See [`docs/quickstart.md`](docs/quickstart.md) for the full setup guide.
 ## Repo structure
 
 ```
-docs/           SDK reference, quickstart, and use case guides
+docs/           Quickstart and use case guides
 examples/       65 working demos organized by vertical (healthcare, retail, etc.)
 users/          Where you build your own demos
 ```
@@ -62,5 +62,5 @@ Browse `examples/` for patterns to reference or copy from. The more detail in yo
 ## Documentation
 
 - [`docs/quickstart.md`](docs/quickstart.md) — installation, setup, running examples
-- [`docs/sdk-reference.md`](docs/sdk-reference.md) — full SDK reference
+- [SDK reference](https://docs.goguava.ai/sdk-reference/agent) — full SDK reference
 - [`docs/use-cases.md`](docs/use-cases.md) — use case patterns and guidance

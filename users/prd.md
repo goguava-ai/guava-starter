@@ -295,4 +295,4 @@ Your assistant will:
 4. Optionally create supporting files (mock data, helpers) as needed
 
 **Reference examples** — browse `/examples/<vertical>/` for working demos similar to your use case.
-The `/docs/sdk-reference.md` and `/docs/quickstart.md` files document the full Guava SDK.
+The full Guava SDK is documented at https://docs.goguava.ai/sdk-reference/agent, and `/docs/quickstart.md` covers setup.
