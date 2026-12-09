@@ -23,12 +23,12 @@ Guava is a voice agent platform for developers. This repo is a starting point fo
    python -m guava.examples.scheduling_outbound +1...  # your phone number
    ```
 
-See [`docs/quickstart.md`](docs/quickstart.md) for the full setup guide.
+See the [SDK quickstart](https://docs.goguava.ai/getting-started/sdk-quickstart) for the full setup guide.
 
 ## Repo structure
 
 ```
-docs/           Quickstart and use case guides
+docs/           Use case guides
 examples/       65 working demos organized by vertical (healthcare, retail, etc.)
 users/          Where you build your own demos
 ```
@@ -61,6 +61,6 @@ Browse `examples/` for patterns to reference or copy from. The more detail in yo
 
 ## Documentation
 
-- [`docs/quickstart.md`](docs/quickstart.md) — installation, setup, running examples
+- [SDK quickstart](https://docs.goguava.ai/getting-started/sdk-quickstart) — installation, setup, running examples
 - [SDK reference](https://docs.goguava.ai/sdk-reference/agent) — full SDK reference
 - [`docs/use-cases.md`](docs/use-cases.md) — use case patterns and guidance
